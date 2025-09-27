@@ -1,0 +1,34 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Aa/FPGA_HLS/fir_filter_analysis/fir_filter_analysis.gen/sources_1/bd/design_1/ipshared/a0c5/hdl/verilog/fir_filter_control_s_axi.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fir_filter_control_s_axi
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Aa/FPGA_HLS/fir_filter_analysis/fir_filter_analysis.gen/sources_1/bd/design_1/ipshared/a0c5/hdl/verilog/fir_filter_flow_control_loop_delay_pipe.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fir_filter_flow_control_loop_delay_pipe
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Aa/FPGA_HLS/fir_filter_analysis/fir_filter_analysis.gen/sources_1/bd/design_1/ipshared/a0c5/hdl/verilog/fir_filter_gmem_m_axi.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fir_filter_gmem_m_axi
+INFO: [VRFC 10-311] analyzing module fir_filter_gmem_m_axi_load
+INFO: [VRFC 10-311] analyzing module fir_filter_gmem_m_axi_store
+INFO: [VRFC 10-311] analyzing module fir_filter_gmem_m_axi_read
+INFO: [VRFC 10-311] analyzing module fir_filter_gmem_m_axi_write
+INFO: [VRFC 10-311] analyzing module fir_filter_gmem_m_axi_burst_converter
+INFO: [VRFC 10-311] analyzing module fir_filter_gmem_m_axi_burst_interleave
+INFO: [VRFC 10-311] analyzing module fir_filter_gmem_m_axi_burst_sequential
+INFO: [VRFC 10-311] analyzing module fir_filter_gmem_m_axi_throttle
+INFO: [VRFC 10-311] analyzing module fir_filter_gmem_m_axi_reg_slice
+INFO: [VRFC 10-311] analyzing module fir_filter_gmem_m_axi_fifo
+INFO: [VRFC 10-311] analyzing module fir_filter_gmem_m_axi_srl
+INFO: [VRFC 10-311] analyzing module fir_filter_gmem_m_axi_mem
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Aa/FPGA_HLS/fir_filter_analysis/fir_filter_analysis.gen/sources_1/bd/design_1/ipshared/a0c5/hdl/verilog/fir_filter_mul_32s_3s_32_2_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fir_filter_mul_32s_3s_32_2_1
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Aa/FPGA_HLS/fir_filter_analysis/fir_filter_analysis.gen/sources_1/bd/design_1/ipshared/a0c5/hdl/verilog/fir_filter.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fir_filter
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Aa/FPGA_HLS/fir_filter_analysis/fir_filter_analysis.ip_user_files/bd/design_1/ip/design_1_fir_filter_0_0/sim/design_1_fir_filter_0_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module design_1_fir_filter_0_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Aa/FPGA_HLS/fir_filter_analysis/fir_filter_analysis.ip_user_files/bd/design_1/ip/design_1_sim_clk_gen_0_0/sim/design_1_sim_clk_gen_0_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module design_1_sim_clk_gen_0_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Aa/FPGA_HLS/fir_filter_analysis/fir_filter_analysis.ip_user_files/bd/design_1/ip/design_1_xlconstant_0_0/sim/design_1_xlconstant_0_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module design_1_xlconstant_0_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Aa/FPGA_HLS/fir_filter_analysis/fir_filter_analysis.ip_user_files/bd/design_1/sim/design_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module design_1
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Aa/FPGA_HLS/fir_filter_analysis/fir_filter_analysis.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module design_1_wrapper
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Aa/FPGA_HLS/fir_filter_analysis/fir_filter_analysis.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
